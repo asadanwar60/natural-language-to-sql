@@ -1,0 +1,27 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Pipenv
+.Python
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Qdrant local storage
+qdrant_storage/
+
+# Uploaded documents
+storage/documents/
+
+# OS
+.DS_Store
+
+# agents
+.agents
+.claude
